@@ -1,0 +1,12 @@
+# Filipino Delight
+
+> Authentic home-style Filipino restaurant in Bossier City, Louisiana offering combo meals, silog plates, appetizers, main dishes, sides, desserts, and drinks.
+
+- Phone: (318) 393-0483
+- Address: 1000 Northgate Rd, Bossier City, LA 71112
+- Hours: Monday Closed; Tuesday–Sunday 11:00 AM – 6:00 PM (America/Chicago)
+- Website: https://www.filipinodelight.net/
+
+## Key Resources
+- [Full Interactive Website & Menu](https://www.filipinodelight.net/): Single-page site with filterable menu, hours, and map.
+- [Complete Menu & Fact Sheet (llms-full.txt)](https://www.filipinodelight.net/llms-full.txt): Full text menu with prices and combo rules.
