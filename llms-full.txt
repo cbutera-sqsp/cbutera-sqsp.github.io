@@ -1,0 +1,61 @@
+# Filipino Delight — Complete Restaurant & Menu Reference
+
+## Business Details
+- Name: Filipino Delight
+- Cuisine: Filipino, Home-Style
+- Website: https://www.filipinodelight.net/
+- Address: 1000 Northgate Rd, Bossier City, LA 71112
+- Phone: (318) 393-0483
+- Hours:
+  - Monday: Closed
+  - Tuesday–Sunday: 11:00 AM – 6:00 PM
+
+## Combo Meals
+- Combo 1 (1 Meat + 1 Side): $8.99 (e.g., Pork Adobo)
+- Combo 2 (2 Meats + 1 Side): $13.00 (e.g., Menudo & Sisig)
+- Combo 3 (3 Meats + 1 Side): $17.00 (meat examples: Beef Kaldereta, Pork Lumpia, Kare-kare)
+- Side options for combos: Garlic Fried Rice (Sinangag), Steamed Rice, Pancit Bihon, Pancit Canton
+
+## Appetizers / A La Carte
+- Shrimp Egg Rolls (10 pcs.): $5.00
+- Chicken / Pork Egg Rolls (6 pcs.): $5.00
+- Vegetable Egg Rolls (3 pcs.): $5.00
+- Ukoy: $2.50
+- Dumplings (6 pcs.): $5.00
+- Tokwa 't Baboy: $7.99
+
+## Silog Plates (Breakfast Favorites)
+- Bangsilog (Boneless milkfish / bangus, fried rice, egg): $10.00
+- Tosilog (Pork tocino, fried rice, egg): $10.00
+- Cornsilog (Corned beef, fried rice, egg): $10.00
+- Hotsilog (Hotdog, fried rice, egg): $10.00
+- Spamsilog (Spam, fried rice, egg): $10.00
+
+## Main Dishes
+- Menudo: Hearty pork cubes and liver stew with potatoes, carrots, and bell peppers in tomato sauce
+- Igado: Sauteed pork and liver strips with potatoes, carrots, and red bell peppers
+- Sinigang na Hipon: Tamarind-soured shrimp soup with kangkong, gabi, siling haba, and mixed vegetables
+- Chicken Tinola: Chicken soup with ginger, unripe papaya, and greens
+- Mongo: Savory mung bean soup with pork and malunggay leaves
+- Pepper Steak: Tender beef slices sauteed with onions and bell peppers in pepper sauce
+
+## Sides
+- Garlic Fried Rice
+- Steamed Rice
+- Pancit Bihon
+- Pancit Canton
+
+## Desserts
+- Turon: $1.50 / piece
+- Bibingka: $2.00 / slice
+- Cassava Cake: $2.00 / slice
+- Biko: $2.00 / slice
+- Ginataang Bilo-bilo: $5.99
+- Halo-halo: $8.99
+
+## Drinks
+- Sago't Gulaman: $3.00
+- Sweet / Unsweetened Tea: $1.99
+- Lemonade: $1.99
+- Arnold Palmer: $1.99
+- Bottled Water: $0.50
